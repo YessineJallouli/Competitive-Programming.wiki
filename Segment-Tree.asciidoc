@@ -1,4 +1,4 @@
-Sum Segment Tree
+Sum of Given Range with Segment Tree + Update
 ```Cpp
 #include <bits/stdc++.h>
 using namespace std;
