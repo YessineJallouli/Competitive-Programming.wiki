@@ -1,3 +1,4 @@
+Binomial coefficient in O(N) with binary exponentiation
 ```Cpp
 #include <bits/stdc++.h>
 using namespace std;
