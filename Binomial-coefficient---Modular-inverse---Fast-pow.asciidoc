@@ -38,12 +38,12 @@ long long C(int n, int k) {
    return fact[n] * invfact[n-k] % mod * invfact[k] % mod;
 }
 
-
 int main() {
    precompute();
 }
 ```
 Binomial coefficient in O(N^2) with dp
+
 ```Cpp
 #include <bits/stdc++.h>
 using namespace std;
@@ -60,7 +60,6 @@ long long C(int n, int k) {
       return dp[n][k] = 1;
    return dp[n][k] = C(n-1, k) + C(n-1, k-1) % mod;
 }
-
 
 int main() {
    memset(dp, -1, sizeof dp);
