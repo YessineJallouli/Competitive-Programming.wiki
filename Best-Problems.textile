@@ -10,5 +10,5 @@ Codeforces :
 1538G --> BinarySearch && math             (2200)  2H
 
 
-Others 👍 
+Others :
 thabit.io/contests/1005/problem/D --> Dp   (1700)  2H
