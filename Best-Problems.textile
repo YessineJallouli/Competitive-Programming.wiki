@@ -7,7 +7,10 @@ Codeforces :
 1176D --> NumberTheory && sorting          (1800)  40mn
 1092F --> Tree && rerooting                (1900)  2H
 1573D --> GameTheory                       (1700)  1H
-1538G --> BinarySearch && math             (2200)  2H
+1538G --> BinarySearch && math             (2100)  2H
+1573F --> Bipartite graph                  (2200)  5H
+1354E --> Bipartite graph && Dp            (2100)  7H
+ 
 
 
 Others :
