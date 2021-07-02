@@ -1,3 +1,4 @@
+```Cpp
 int Find(int node) {
    if (par[node] == node)
       return node;
