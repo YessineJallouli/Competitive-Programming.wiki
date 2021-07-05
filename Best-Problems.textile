@@ -10,7 +10,7 @@ Codeforces :
 1538G --> BinarySearch && math             (2100)  2H
 1573F --> Bipartite graph                  (2200)  5H
 1354E --> Bipartite graph && Dp            (2100)  7H
- 
+1471F --> Graph && Greedy                  (2200)  not_solved 
 
 
 Others :
