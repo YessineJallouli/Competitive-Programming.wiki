@@ -124,4 +124,4 @@ void suffix_array(string &s) {
 <img src="https://latex.codecogs.com/svg.image?Complexity&space;:&space;O(n\cdot&space;logn)" title="Complexity : O(n\cdot logn)" />
 
 Resources :
-codeforces.com/edu/course/2/lesson/2
+https://codeforces.com/edu/course/2/lesson/2
