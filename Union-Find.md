@@ -2,7 +2,7 @@
 int Find(int node) {
    if (par[node] == node)
       return node;
-   return Find(par[node]);
+   return par[node] = Find(par[node]);
 }
 
 void  Union(int n1, int n2) {
