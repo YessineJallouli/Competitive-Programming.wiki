@@ -1,4 +1,5 @@
-Codeforces : 
+<pre>
+Codeforces :
 1520G --> Bfs && Greedy                    (2200)  1H30
 1307D --> Bfs && Sorting                   (1900)  2H
 1454E --> Dfs && Graphs && combinatorics   (2000)  2H30
@@ -16,3 +17,4 @@ Codeforces :
 
 Others :
 thabit.io/contests/1005/problem/D --> Dp   (1700)  2H
+</pre>
