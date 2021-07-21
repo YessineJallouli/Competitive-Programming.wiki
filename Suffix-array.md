@@ -48,5 +48,8 @@ void suffix_array(string &s) {
       cout << i << ' ';
 }
 ```
+Complexity : 
+<img src="https://latex.codecogs.com/svg.image?O(n*log^{2}n)" title="O(n*log^{2}n)" />
+
 Resources :
 Codeforces EDU
