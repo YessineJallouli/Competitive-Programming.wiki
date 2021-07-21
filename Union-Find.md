@@ -13,3 +13,6 @@ void  Union(int n1, int n2) {
    par[a1] = a2;
    taille[a2]+= taille[a1];
 }
+```
+Resources : 
+http://www.france-ioi.org/algo/task.php?idChapter=540&idTask=836
