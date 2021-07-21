@@ -1,12 +1,10 @@
 ```Cpp
 void suffix_array(string &s) {
    s+= '$';
-
    /// Let's use three vectors :
    /// a contains as left part the pair of two equivalence classes and as the second part the index
    /// p contains the ordering of the strings
    /// c contains the equivalence classes
-   
    int n = s.size();
    vector<int> p(n), c(n);
    {
@@ -17,7 +15,6 @@ void suffix_array(string &s) {
       sort(a.begin(), a.end());
       for (int i = 0; i < n; i++)
          p[i] = a[i].second;
- 
       c[p[0]] = 0;
       for (int i = 1; i < n; i++) {
          c[p[i]] = c[p[i-1]];
@@ -25,7 +22,6 @@ void suffix_array(string &s) {
             c[p[i]]++;
       }
    }
- 
    int k = 0;
    while ((1 << k) < n) {
       vector<pair<pair<int,int>, int>> a(n);
@@ -47,7 +43,7 @@ void suffix_array(string &s) {
       cout << i << ' ';
 }
 ```
-<img src="https://latex.codecogs.com/svg.image?Complexity&space;:&space;O(n\cdot&space;log^{2}n)" title="Complexity : O(n\cdot log^{2}n)" />
+<img src="https://latex.codecogs.com/svg.image?Complexity&space;:&space;O(n\cdot&space;log^{2}n)" title="Complexity : O(n\cdot log^{2}n)" />   
 
 Optimizations : 
 ```Cpp
@@ -72,13 +68,7 @@ void count_sort(vector<int> &p, vector<int> &c) {
 }
  
 void suffix_array(string &s) {
- 
    s+= '$';
- 
-   /// Let's use two vectors :
-   /// p contains the ordering of the strings
-   /// c contains the equivalence classes
- 
    int n = s.size();
    vector<int> p(n), c(n);
    {
@@ -97,12 +87,10 @@ void suffix_array(string &s) {
             c[p[i]]++;
       }
    }
- 
    int k = 0;
    while ((1 << k) < n) {
       for (int i = 0; i < n; i++)
-         p[i] = (p[i] - (1 << k) + n)%n;
- 
+         p[i] = (p[i] - (1 << k) + n) % n;
       count_sort(p,c);
       vector<int> new_c(n);
       new_c[p[0]] = 0;
