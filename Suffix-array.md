@@ -1,8 +1,7 @@
 ```Cpp
 void suffix_array(string &s) {
-   
    s+= '$';
- 
+
    /// Let's use three vectors :
    /// a contains as left part the pair of two equivalence classes and as the second part the index
    /// p contains the ordering of the strings
