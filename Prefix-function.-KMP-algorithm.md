@@ -18,4 +18,4 @@ vector<int> prefix_function(string &s) {
 Resources : \
 https://www.youtube.com/watch?v=GTJr8OvyEVQ \
 https://www.youtube.com/watch?v=KG44VoDtsAA \
-https://cp-algorithms.com/string/prefix-function.html \
+https://cp-algorithms.com/string/prefix-function.html
