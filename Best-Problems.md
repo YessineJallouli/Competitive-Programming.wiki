@@ -14,7 +14,7 @@ Codeforces :
 1471F --> Graph && Greedy                  (2200)  not_solved 
 1513D --> Dsu && MST                       (2000)  2H
 1547F --> Seg Tree & BinarySearch          (1900)  1H
-
+1551E --> Dp                               (????)  2H
 
 Others :
 thabit.io/contests/1005/problem/D --> Dp   (1700)  2H
