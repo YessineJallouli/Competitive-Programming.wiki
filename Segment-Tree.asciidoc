@@ -5,6 +5,8 @@ using namespace std;
 
 vector<long long> tree;
 
+/// node = 1, left = 0, right = N-1, qA = a, qB = b
+
 long long sum_range(int node, int left, int right, int qA, int qB) {
    if (left >= qA && right <= qB)
       return tree[node];
