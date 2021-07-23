@@ -13,6 +13,7 @@ Codeforces :
 1354E --> Bipartite graph && Dp            (2100)  7H
 1471F --> Graph && Greedy                  (2200)  not_solved 
 1513D --> Dsu && MST                       (2000)  2H
+1547F --> Seg Tree & BinarySearch          (1900)  1H
 
 
 Others :
