@@ -1,7 +1,7 @@
-Let's begin with prefix function : 
 ```Cpp
 string ch,s; cin >> ch >> s;
 int n = s.size();
+/// Prefix function
 vector<int> pr(n);
 pr[0] = 0;
 for (int i = 1; i < n; i++) {
@@ -12,6 +12,7 @@ for (int i = 1; i < n; i++) {
       j++;
    pr[i] = j;
 }
+/// String matching
 bool ans = false;
 int j = 0;
 for (int i = 0; i < (int) ch.size(); i++) {
