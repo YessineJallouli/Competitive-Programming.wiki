@@ -12,7 +12,7 @@ for (int i = 1; i < n; i++) {
       j++;
    pr[i] = j;
 }
-/// String matching
+/// Pattern matching
 bool ans = false;
 int j = 0;
 for (int i = 0; i < (int) ch.size(); i++) {
