@@ -1,43 +1,60 @@
 Sum of Given Range with Segment Tree + Update
 ```Cpp
-#include <bits/stdc++.h>
-using namespace std;
+const int N = 2e5+2; /// n max
+int n;
+ll a[N], tree[2*N];
 
-vector<long long> tree;
-
-/// node = 1, left = 0, right = N-1, qA = a, qB = b
-
-long long sum_range(int node, int left, int right, int qA, int qB) {
-   if (left >= qA && right <= qB)
-      return tree[node];
-   if (right < qA || left > qB)
-      return 0;
-   int mid = (left+right)/2;
-   return sum_range(2*node, left, mid, qA, qB) + sum_range(2*node+1, mid+1, right, qA, qB);
+ll mrg(ll x, ll y) {
+   return x+y;
 }
 
-void update(int id, int v, int n) {
-   tree[n+id] = v;
-   for (int i = (n+id)/2; i > 0; i/= 2)
-      tree[i] = tree[2*i] + tree[2*i+1];
+void build(int id = 0, int ns = 0, int ne = n-1) {
+   if (ns == ne) {
+      tree[id] = a[ns];
+      return;
+   }
+   int l = 2*id+1;
+   int r = 2*id+2;
+   int md = (ns+ne)/2;
+   build(l, ns, md);
+   build(r, md+1, ne);
+   tree[id] = mrg(tree[l], tree[r]);
+}
+
+ll get(int qs, int qe, int id = 0, int ns = 0, int ne = n-1) {
+   if (ns > qe || ne < qs) {
+      return 0;
+   }
+   if (qs <= ns && qe >= ne) {
+      return tree[id];
+   }
+   int l = 2*id+1;
+   int r = 2*id+2;
+   int md = (ns+ne)/2;
+   return mrg(get(qs, qe, l, ns, md), get(qs, qe, r, md+1, ne));
+}
+
+void upd(int pos, int val, int id = 0, int ns = 0, int ne = n-1) {
+   if (pos > ne || pos < ns)
+      return;
+   if (ns == ne) {
+      tree[id] = val;
+      return;
+   }
+   int l = 2*id+1;
+   int r = 2*id+2;
+   int md = (ns+ne)/2;
+   upd(pos, val, l, ns, md);
+   upd(pos, val ,r, md+1, ne);
+   tree[id] = mrg(tree[l], tree[r]);
 }
 
 int main() {
-   int N; cin >> N;
-   vector<int> a(N);
-   for (int i = 0; i < N; i++)
+   SaveTime
+   cin >> n;
+   for (int i = 0; i < n; i++)
       cin >> a[i];
-   while (N&(N-1)) {
-      a.push_back(0);
-      N++;
-   }
-   tree.resize(2*N);
-   for (int i = 0; i < N; i++) {
-      tree[i+N] = a[i];
-   }
-   for (int i = N-1; i > 0; i--) {
-      tree[i] = tree[2*i] + tree[2*i+1];
-   }
+   build();
 }
 ```
 Resources : 
