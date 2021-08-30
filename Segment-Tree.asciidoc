@@ -29,7 +29,7 @@ void build(int id = 0, int ns = 0, int ne = n-1) {
 
 ll get(int qs, int qe, int id = 0, int ns = 0, int ne = n-1) {
    if (ns > qe || ne < qs) {
-      return 0; // 0 for sum/gcd/or/xor and 1 for and/product
+      return 0; // 0 for sum/gcd/or/xor and 1 for and/product and infinity for max/min
    }
    if (qs <= ns && qe >= ne) {
       return tree[id];
