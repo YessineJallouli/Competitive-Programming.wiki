@@ -13,6 +13,6 @@ mt19937_64 mt(chrono::steady_clock::now().time_since_epoch().count());
 using namespace std;
 
 int main() {
-   
+   SaveTime
 }
 ```
