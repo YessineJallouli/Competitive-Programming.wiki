@@ -6,7 +6,7 @@ Sum of Given Range with Segment Tree + Update
 #define SaveTime ios_base::sync_with_stdio(false), cin.tie(0);
 using namespace std;
 
-const int N = 2e5+2; /// n max
+const int N = 2e5+2; // n max
 int n;
 ll a[N], tree[2*N];
 
