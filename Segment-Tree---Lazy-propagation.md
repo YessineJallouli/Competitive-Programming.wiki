@@ -17,6 +17,19 @@ ll mrg(ll a, ll b) {
    return a+b;
 }
 
+void build(int id = 0, int ns = 0, int ne = n-1) {
+   if (ns == ne) {
+      tree[id] = a[ns];
+      return;
+   }
+   int l = 2*id+1;
+   int r = 2*id+2;
+   int md = (ns+ne)/2;
+   build(l, ns, md);
+   build(r, md+1, ne);
+   tree[id] = mrg(tree[l], tree[r]);
+}
+
 void unlazy(int id, int ns, int ne) {
    if (marked[id] == 0)
       return;
