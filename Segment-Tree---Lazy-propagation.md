@@ -5,7 +5,7 @@
 using namespace std;
 
 const int N = 2e5+2;
-ll tree[4*N], lazy[4*N];
+ll tree[4*N], lazy[4*N], a[N];
 bool marked[4*N];
 
 int n;
