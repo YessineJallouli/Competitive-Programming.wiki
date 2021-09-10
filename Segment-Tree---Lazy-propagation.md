@@ -80,3 +80,5 @@ ll get(int qs,int qe, int id = 0, int ns = 0, int ne = n-1) {
 int main() {
    // don't forget initialization
 }
+```
+Resources : https://youtu.be/7tZFG4tx5hQ
