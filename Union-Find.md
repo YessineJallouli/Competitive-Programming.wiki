@@ -1,4 +1,14 @@
 ```Cpp
+#include <bits/stdc++.h>
+#define ll long long
+#define SaveTime ios_base::sync_with_stdio(false), cin.tie(0);
+
+using namespace std;
+
+const int mx = 2e5+7;
+
+int par[mx];
+
 int Find(int node) {
    if (par[node] == node)
       return node;
@@ -11,7 +21,12 @@ void  Union(int n1, int n2) {
    if (a1 == a2)
       return;
    par[a1] = a2;
-   taille[a2]+= taille[a1];
+}
+
+int main() {
+   SaveTime
+   for (int i = 0; i < mx; i++)
+      par[i] = i;
 }
 ```
 Resources : 
