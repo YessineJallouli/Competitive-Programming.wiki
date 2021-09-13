@@ -26,3 +26,20 @@ int main() {
    SaveTime
    cin >> n;
 }
+```
+Sum + Update in a matrix
+```Cpp
+void upd(int x, int y, int val) {
+   for (; x <= n; x += x&(-x))
+      for (int j = y; j <= n; j+= j&(-j))
+         tree[x][j]+= val;
+}
+
+ll get(int x, int y) {
+   ll res = 0;
+   for (; x; x-= x&(-x))
+      for (int j = y; j ; j-=j&(-j))
+         res+= tree[x][j];
+   return res;
+}
+```
