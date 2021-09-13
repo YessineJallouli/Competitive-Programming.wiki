@@ -11,7 +11,7 @@ int n;
 // Fenwick tree is used only for sum and xor (I guess)
 
 void upd(int x, int val) {
-   for (; x < n; x += x&(-x))
+   for (; x <= n; x += x&(-x))
       tree[x]+= val;
 }
 
