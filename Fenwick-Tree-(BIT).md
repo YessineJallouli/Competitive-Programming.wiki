@@ -5,12 +5,13 @@ Sum of a range + update
 #define SaveTime ios_base::sync_with_stdio(false), cin.tie(0);
 using namespace std;
 const int N = 1e5 + 7;
-int tree[N];
+int tree[N], a[N];
+int n;
 
 // Fenwick tree is used only for sum and xor (I guess)
 
 void upd(int x, int val) {
-   for (; x < N; x += x&(-x))
+   for (; x < n; x += x&(-x))
       tree[x]+= val;
 }
 
@@ -20,9 +21,6 @@ int get(int x) {
       res+= tree[x];
    return res;
 }
-
-int n;
-int a[N];
 
 int main() {
    SaveTime
