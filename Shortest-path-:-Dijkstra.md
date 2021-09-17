@@ -24,7 +24,7 @@ int main() {
       graph[a].push_back({b,w});
       graph[b].push_back({a,w});
    }
- 
+   // Shortest path from 1 to n
    d[1] = 0;
    q.push({0, 1});
    while (!q.empty()) {
