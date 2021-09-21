@@ -1,3 +1,7 @@
+| Syntax      | Description | Test Text     |
+| :---        |    :----:   |          ---: |
+| Header      | Title       | Here's this   |
+| Paragraph   | Text        | And more      |
 ## Welcome to the Competetive-Programming wiki!
 ### Number Theory : 
 [Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2))
