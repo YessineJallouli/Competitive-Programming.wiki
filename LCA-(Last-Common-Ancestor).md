@@ -44,8 +44,6 @@ int main() {
    SaveTime
 }
 ```
-Resources : 
-
-https://youtu.be/oib-XsjFa-M
-
+Resources : \
+https://youtu.be/oib-XsjFa-M \
 https://youtu.be/dOAxrhAUIhA
