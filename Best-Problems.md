@@ -21,7 +21,8 @@ Codeforces :
 1552C --> Adhoc                             (1800)  1H30
 0510C --> Graph/Sorting (Topological Sort)  (1600)  2H
 0126B --> Prefix array || Z function        (1700)  2H     
-0641E --> Fen Tree && Compression           (2000)  2H          
+0641E --> Fen Tree && Compression           (2000)  2H     
+101473J > LCA && MST                        (2000)  2H     
 Others :
 thabit.io/contests/1005/problem/D --> Dp   (1700)  2H
 </pre>
