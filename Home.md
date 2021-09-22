@@ -8,6 +8,7 @@
 [Shortest path : Dijkstra](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Dijkstra)\
 [Shortest path : Bellman Ford](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Bellman-Ford) \
 [Shortest path : Floyd Warshall](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Floyd-Warshall) \
+[Rerooting Technique](https://github.com/YessineJallouli/Competetive-Programming/wiki/Rerooting-Technique) \
 [LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Lowest-Common-Ancestor)) \
 [Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find)
 ### Data Structures :
