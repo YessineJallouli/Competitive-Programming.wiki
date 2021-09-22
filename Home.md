@@ -5,7 +5,7 @@
 [Shortest path : Dijkstra](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Dijkstra)\
 [Shortest path : Bellman Ford](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Bellman-Ford) \
 [Shortest path : Floyd Warshall](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Floyd-Warshall) \
-[LCA (Last Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Last-Common-Ancestor)) \
+[LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Last-Common-Ancestor)) \
 [Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find)
 ### Data Structures :
 [Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree) \
