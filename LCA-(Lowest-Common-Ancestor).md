@@ -4,7 +4,7 @@
 #define SaveTime ios_base::sync_with_stdio(false), cin.tie(0);
 using namespace std;
 
-const int N = 2e5+7;
+const int N = 3e5+7;
 const int LOG = 20;
 int up[N][LOG];
 int depth[N];
