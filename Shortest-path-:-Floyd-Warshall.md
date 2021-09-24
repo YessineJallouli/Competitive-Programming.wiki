@@ -29,3 +29,4 @@ int main() {
    }
 }
 ```
+<img src="https://latex.codecogs.com/svg.image?Complexity&space;:&space;O(N^{3})" title="Complexity : O(N^{3})" />
