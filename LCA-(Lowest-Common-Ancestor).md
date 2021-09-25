@@ -46,4 +46,6 @@ int main() {
 ```
 Resources : \
 https://youtu.be/oib-XsjFa-M \
-https://youtu.be/dOAxrhAUIhA
+https://youtu.be/dOAxrhAUIhA \
+Problems : \
+https://codeforces.com/gym/101473/attachments (Problem J)
