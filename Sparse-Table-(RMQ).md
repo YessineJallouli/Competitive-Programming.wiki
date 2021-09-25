@@ -37,5 +37,7 @@ int main()
    build();
 }
 ```
-Resources : 
-https://youtu.be/0jWeUdxrGm4
+Resources : \
+https://youtu.be/0jWeUdxrGm4 \
+Problems : \
+https://codeforces.com/contest/1549/problem/D
