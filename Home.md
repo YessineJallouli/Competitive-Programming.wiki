@@ -9,6 +9,7 @@
 [Shortest path : Bellman Ford](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Bellman-Ford) \
 [Shortest path : Floyd Warshall](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Floyd-Warshall) \
 [Topological Sort](https://github.com/YessineJallouli/Competetive-Programming/wiki/Topological-Sort) \
+[Strongly Connected Components (SCC)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Strongly-Connected-Components-(SCC)) \
 [Krushkal's MST (Minimum Spanning Tree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Krushkal's-MST-(Minimum-Spanning-Tree)) \
 [Rerooting Technique](https://github.com/YessineJallouli/Competetive-Programming/wiki/Rerooting-Technique) \
 [LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Lowest-Common-Ancestor)) \
