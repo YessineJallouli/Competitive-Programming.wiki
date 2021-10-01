@@ -8,7 +8,7 @@ using namespace std;
 
 const int N = 4e5+2; // n max
 int n;
-ll a[N], tree[2*N];
+ll a[N], tree[4*N];
 
 ll mrg(ll x, ll y) {
    return x+y;
