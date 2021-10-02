@@ -29,5 +29,7 @@ int main() {
       par[i] = i;
 }
 ```
-Resources : 
-http://www.france-ioi.org/algo/task.php?idChapter=540&idTask=836
+Resources : \
+http://www.france-ioi.org/algo/task.php?idChapter=540&idTask=836 \
+Problems : \
+https://codeforces.com/group/Gb7ARsml3C/contest/338746/problem/G
