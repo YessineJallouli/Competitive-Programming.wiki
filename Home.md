@@ -15,6 +15,7 @@
 [LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Lowest-Common-Ancestor)) \
 [Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find)
 ### Data Structures :
+[Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
 [Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree) \
 [Segment Tree Lazy propagation](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree---Lazy-propagation) \
 [Fenwick Tree (BIT)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Fenwick-Tree-(BIT)) \
