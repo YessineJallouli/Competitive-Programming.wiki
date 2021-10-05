@@ -22,5 +22,5 @@
 [Sparse Table (RMQ)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sparse-Table-(RMQ))
 ### Strings :
 [Prefix function. KMP algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Prefix-function.-KMP-algorithm) \
-[Z algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Z-algorithm) \
+[Z-function](https://github.com/YessineJallouli/Competetive-Programming/wiki/Z-function) \
 [Suffix array](https://github.com/YessineJallouli/Competetive-Programming/wiki/Suffix-array)
