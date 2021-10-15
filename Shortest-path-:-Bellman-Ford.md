@@ -56,5 +56,44 @@ int main() {
    }
 }
 ```
+/// Oussama
+```Cpp
+#include <bits/stdc++.h>
+using namespace std;
+#define ll long long
+#define INF 30000
+#define pi pair<int,int>
+int n,m,s=1,u,v,w;
+vector<pair<int,int> > G[101];
+int d[101];
+
+int main() {
+    ios_base::sync_with_stdio(0);
+    cin >> n >> m;
+    for(int i=0;i<m;++i){
+        cin >> u >> v >> w;
+        G[u].push_back({w,v});
+    }
+    for(int i=1;i<=n;++i){
+        if(i==s)
+            d[i]=0;
+        else
+            d[i]=INF;
+    }
+    priority_queue<pi, vector<pi> , greater<pi> > pq;
+    pq.push({0,s});
+    while(!pq.empty()){
+        int w=pq.top().first,v=pq.top().second;
+        pq.pop();
+        for(pi p : G[v]){
+            if(d[p.second]>d[v]+p.first){
+                d[p.second]=d[v]+p.first;
+                pq.push({d[p.second],p.second});
+            }
+        }
+    }
+    for(int i=1;i<=n;++i) cout << d[i] << ' ';
+}
+```
 Resources : \
 https://youtu.be/Pn7rCyqwZbQ
