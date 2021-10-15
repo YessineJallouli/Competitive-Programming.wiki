@@ -39,8 +39,8 @@ int main() {
       int a = get<1>(graph[i]), b = get<2>(graph[i]), w = get<0>(graph[i]);
       if (Union(a,b))
          continue;
-      MST[a].push_back({b,w});
-      MST[b].push_back({a,w});
+      MST[a].push_back({w,b});
+      MST[b].push_back({w,a});
    }
 }
 ```
