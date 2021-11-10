@@ -29,6 +29,8 @@ bool cmp(node n1, node n2) {
 
 int main() {
    SaveTime
+   int n; cin >> n;
+   block = sqrt(n);
 }
 ```
 Resources : \
