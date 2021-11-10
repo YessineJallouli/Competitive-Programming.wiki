@@ -16,6 +16,7 @@
 [Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
 [Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree) \
 [Segment Tree Lazy propagation](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree---Lazy-propagation) \
+[Dynamic Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Dynamic-Segment-Tree) \
 [Fenwick Tree (BIT)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Fenwick-Tree-(BIT)) \
 [Sparse Table (RMQ)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sparse-Table-(RMQ))
 ### Strings :
