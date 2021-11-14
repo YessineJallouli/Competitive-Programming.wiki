@@ -16,6 +16,7 @@
 [Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
 [Mo's on tree (Query on Subtree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-subtree)) \
 [Mo's on tree (Query on Path)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-Path)) \
+[Mo's & Update](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-&-Update) \
 [Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree) \
 [Segment Tree Lazy propagation](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree---Lazy-propagation) \
 [Dynamic Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Dynamic-Segment-Tree) \
