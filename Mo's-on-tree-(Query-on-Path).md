@@ -33,6 +33,7 @@ int depth[N];
 int tin[N];
 int tout[N];
 int up[N][LOG];
+bool visited[N];
 vector<int> tim;
 
 
@@ -74,7 +75,7 @@ int lca(int a, int b) {
 }
 
 void ins(int node) {
-
+    // use the array visited to check if you visited the node or not
 }
 
 void del(int node) {
