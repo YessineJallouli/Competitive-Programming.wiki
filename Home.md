@@ -11,7 +11,8 @@
 [Krushkal's MST (Minimum Spanning Tree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Krushkal's-MST-(Minimum-Spanning-Tree)) \
 [Prim's MST (Minimum Spanning Tree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Prim's-MST-(Minimum-Spanning-Tree))\
 [LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Lowest-Common-Ancestor)) \
-[Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find)
+[Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find) \
+[Bipartite matching : Hungarian algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Bipartite-matching-:-Hungarian-algorithm)
 ### Data Structures :
 [Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
 [Mo's on tree (Query on Subtree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-subtree)) \
