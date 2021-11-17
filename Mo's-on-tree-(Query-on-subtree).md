@@ -30,6 +30,7 @@ const int N = 2e5+7;
 vector<vector<int>> tree(N);
 int tin[N];
 int tout[N];
+bool visited[N];
 vector<int> tim;
 
 void dfs(int node, int par = -1) {
@@ -45,7 +46,7 @@ void dfs(int node, int par = -1) {
 }
 
 void ins(int id) {
-
+    // if the node is visited just return 
 }
 
 void del(int id) {
