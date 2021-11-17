@@ -28,6 +28,7 @@ bool cmp(query q1, query q2) {
 
 const int N = 2e5+7;
 int a[N];
+// nb is the answer for every query, it can be long long
 int nb = 0;
 
 void ins(int id) {
@@ -42,6 +43,7 @@ int main() {
     SaveTime
     int n,q; cin >> n >> q;
     block = n/sqrt(q)+1;
+    // array a is 0 based
     for (int i = 0; i < n; i++)
         cin >> a[i];
     query qr[q];
