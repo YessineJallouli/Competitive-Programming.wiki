@@ -5,13 +5,14 @@
 using namespace std;
 
 const int N = 1e5+7;
+int neutral = 0;   //neutral element
 
 struct node {
     int sum;
     node *l;
     node *r;
     node() {
-        sum = 0;
+        sum = neutral;
         l = NULL;
         r = NULL;
     }
@@ -24,7 +25,11 @@ struct node {
 
 inline int segment_sum(node * root)
 {
-    return root?root->sum:0;
+    return root?root->sum:neutral;
+}
+
+node* mrg(node *n1, node *n2) {
+    return new node(segment_sum(n1) + segment_sum(n2), n1, n2);
 }
 
 node* insert(node* root, int pos, int val, int ns = -1e9, int ne = 1e9) {
@@ -40,7 +45,7 @@ node* insert(node* root, int pos, int val, int ns = -1e9, int ne = 1e9) {
     int md = (ns+ne)/2;
     node* n1 = insert(root->l, pos, val, ns, md);
     node* n2 = insert(root->r, pos, val, md+1, ne);
-    return new node(segment_sum(n1)+ segment_sum(n2), n1,n2);
+    return mrg(n1,n2);
 }
 
 int main() {
