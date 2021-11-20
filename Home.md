@@ -20,6 +20,7 @@
 [Mo's & Update](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-&-Update) \
 [Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree) \
 [Segment Tree Lazy propagation](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree---Lazy-propagation) \
+[Ordered Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Ordered-Segment-Tree)\
 [Dynamic Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Dynamic-Segment-Tree) \
 [Persistent Dynamic Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Persistent-Dynamic-Segment-Tree)\
 [Fenwick Tree (BIT)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Fenwick-Tree-(BIT)) \
