@@ -59,3 +59,5 @@ int main() {
     }
 }
 ```
+Problems :\
+https://www.spoj.com/problems/KQUERY/en/
