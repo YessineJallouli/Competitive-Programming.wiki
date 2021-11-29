@@ -25,7 +25,8 @@
 [Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
 [Mo's on tree (Query on Subtree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-subtree)) \
 [Mo's on tree (Query on Path)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-Path)) \
-[Mo's & Update](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-&-Update)
+[Mo's & Update](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-&-Update) \
+[Heavy Light Decomposition](https://github.com/YessineJallouli/Competetive-Programming/wiki/Heavy-light-decomposition)
 ### Strings :
 [Prefix function. KMP algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Prefix-function.-KMP-algorithm) \
 [Z-function](https://github.com/YessineJallouli/Competetive-Programming/wiki/Z-function) \
