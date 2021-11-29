@@ -5,22 +5,20 @@
 using namespace std;
 
 const int N = 1e5+7;
-int sz[N];
-int heavy[N];
-int segTree[4*N];
-int color[N];
-vector<vector<pair<int,int>>> tree(N);
+int sz[N], heavy[N], depth[N], top[N], pos[N], par[N];
+vector<vector<int>> tree(N);
 vector<int> segment_ids;
-int segmentPos[N];
 int n;
 
-void dfs1(int node, int pr = -1) {
+void dfs(int node, int pr = -1) {
     sz[node] = 1;
     int mx = 0;
-    for (auto [ch,w] : tree[node]) {
+    for (int ch : tree[node]) {
         if (ch == pr)
             continue;
-        dfs1(ch, node);
+        par[ch] = node;
+        depth[ch] = depth[node] + 1;
+        dfs(ch, node);
         sz[node]+= sz[ch];
         if (mx < sz[ch]) {
             mx = sz[ch];
@@ -29,80 +27,47 @@ void dfs1(int node, int pr = -1) {
     }
 }
 
-void dfs2(int node, int pr = -1) {
+void decompose(int node, int head, int pr = -1) {
     segment_ids.push_back(node);
-    segmentPos[node] = segment_ids.size()-1;
-    if (heavy[node])
-        dfs2(heavy[node], node);
-    for (auto [ch, w] : tree[node]) {
+    pos[node] = segment_ids.size()-1;
+    top[node] = head;
+    if (heavy[node]) {
+        decompose(heavy[node], head, node);
+    }
+    for (int ch : tree[node]) {
         if (ch == pr || ch == heavy[node])
             continue;
-        dfs2(ch, node);
+        decompose(ch, ch, node);
     }
-}
-
-int mrg(int a, int b) {
-    return max(a,b);
-}
-
-void build(int id = 0, int ns = 0, int ne = n-1) {
-    if (ns == ne) {
-        segTree[id] = color[ns];
-        return;
-    }
-    int md = (ns+ne)/2;
-    int l = 2*id+1;
-    int r = 2*id+2;
-    build(l,ns,md);
-    build(r,md+1,ne),
-    segTree[id] = mrg(segTree[l], segTree[r]);
-}
-
-void upd(int pos, int val, int id = 0, int ns = 0, int ne = n-1) {
-    if (pos < ns || pos > ne)
-        return;
-    if (ns == ne) {
-        segTree[id] = color[segmentPos[ns]];
-        return;
-    }
-    int md = (ns+ne)/2;
-    int l = 2*id+1;
-    int r = 2*id+2;
-    upd(pos, val, l, ns, md);
-    upd(pos, val, r, md+1, ne);
-    segTree[id] = mrg(segTree[l], segTree[r]);
-}
-
-int neutral = 0;
-
-int get(int qs, int qe, int id = 0, int ns = 0, int ne = n-1) {
-    if (qs > ne || qe < ns)
-        return neutral;
-    if (ns >= qs && ne <= qe)
-        return segTree[id];
-    int md = (ns+ne)/2;
-    int l = 2*id+1;
-    int r = 2*id+2;
-    int n1 = get(qs, qe, l, ns, md);
-    int n2 = get(qs, qe, r, md+1, ne);
-    return mrg(n1,n2);
 }
 
 int main() {
     //SaveTime;
-    int T; cin >> T;
-    while (T--) {
-        segment_ids.clear();
-        cin >> n;
-        for (int i = 0; i < n-1; i++) {
-            upd(i+1, 0);
-            int a,b,w; cin >> a >> b >> w;
-            tree[a].push_back({b,w});
-            tree[b].push_back({a,w});
+    cin >> n;
+    for (int i = 1; i <= n; i++) {
+        int nb; cin >> nb;
+        for (int j = 0; j < nb; j++) {
+            int v; cin >> v;
+            tree[i].push_back(v);
+            tree[v].push_back(i);
         }
-        dfs1(1);
-        dfs2(1);
-        build();
+    }
+    depth[1] = 0;
+    par[1] = 1;
+    dfs(1);
+    decompose(1, 1);
+    int q; cin >> q;
+    while (q--) {
+        int a,b; cin >> a >> b;
+        for (; top[a] != top[b]; b = par[top[b]]) {
+            if (depth[top[a]] > depth[top[b]])
+                swap(a,b);
+            // query : pos[top[b]] .. pos[b]
+        }
+        if (depth[a] > depth[b])
+            swap(a,b);
+        // query : pos[a] .. pos[b]
+        cout << a << '\n';
     }
 }
 ```
