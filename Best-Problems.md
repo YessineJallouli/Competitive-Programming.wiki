@@ -25,5 +25,5 @@ Codeforces :
 101473J > LCA && MST                        (2000)      
 1605D --> GameTheory && Tree && Bitwise     (2100)
 Others :
-thabit.io/contests/1005/problem/D --> Dp   (1700)  2H
+thabit.io/contests/1005/problem/D --> Dp
 </pre>
