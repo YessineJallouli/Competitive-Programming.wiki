@@ -1,7 +1,8 @@
 ## Welcome to the Competetive-Programming wiki!
 
 ### ___ :
-[Stress Test](https://github.com/YessineJallouli/Competetive-Programming/wiki/Stress-Test)
+[Stress Test](https://github.com/YessineJallouli/Competetive-Programming/wiki/Stress-Test) \
+[Squelette](https://github.com/YessineJallouli/Competetive-Programming/wiki/Squelette) \
 
 ### Number Theory : 
 [Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2)) \
