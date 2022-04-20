@@ -1,6 +1,6 @@
 ## Welcome to the Competetive-Programming wiki!
 
-### ___ :
+### Tools for contest :
 [Stress Test](https://github.com/YessineJallouli/Competetive-Programming/wiki/Stress-Test) \
 [Squelette](https://github.com/YessineJallouli/Competetive-Programming/wiki/Squelette) \
 [CodeJam HackerCup](https://github.com/YessineJallouli/Competetive-Programming/wiki/Code-Jam---Hackercup) \
