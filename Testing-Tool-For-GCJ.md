@@ -371,7 +371,7 @@ int main() {
 
 </Details>
 
-Put those three files in the same directory then create executable file of main.cpp using this command : 
+Put those three files in the same directory and then create executable file of main.cpp using this command : 
 ```sh
 g++ main.cpp -o main
 ```
