@@ -380,3 +380,6 @@ Now, execute this command to launch the testing tool :
 ``` sh
 python3 interactive-runner.py python3 testing-tool.py -- ./main
 ```  
+Everything is fine :blush:
+
+![result](https://i.ibb.co/Hztmtry/Screenshot-from-2022-04-20-02-06-18.png)
