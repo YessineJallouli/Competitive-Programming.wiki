@@ -1,5 +1,5 @@
 <Details>
-<summary style=>Interactive Runner.py</summary>
+<summary style=>interactive-runner.py</summary>
 
 ```Python
 # This code can be run as python2 or python3 in most systems.
@@ -128,7 +128,7 @@ else:
 </details>
 
 <Details>
-<summary style=>Testing Tool.py</summary>
+<summary style=>testing-tool.py</summary>
 
 ```python
 
