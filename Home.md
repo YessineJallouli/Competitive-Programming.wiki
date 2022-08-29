@@ -28,6 +28,7 @@
 [Persistent Dynamic Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Persistent-Dynamic-Segment-Tree)\
 [Fenwick Tree (BIT)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Fenwick-Tree-(BIT)) \
 [Sparse Table (RMQ)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sparse-Table-(RMQ)) \
+[Trie](https://github.com/YessineJallouli/Competetive-Programming/wiki/Trie) \
 [0-1 Trie](https://github.com/YessineJallouli/Competetive-Programming/wiki/0-1-Trie) 
 ### Algorithms :
 [Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
