@@ -23,7 +23,8 @@
 [Bipartite matching : Hungarian algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Bipartite-matching-:-Hungarian-algorithm)
 ### Data Structures 
 [Ordered Statistic Tree (__gnu_pbds)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Ordered-Statistic-Tree-(__gnu_pbds)) \
-[Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree) \
+[Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree)\
+[2D Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/2D-Segment-Tree) \
 [Segment Tree Lazy propagation](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree---Lazy-propagation) \
 [Ordered Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Ordered-Segment-Tree)\
 [Dynamic Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Dynamic-Segment-Tree) \
