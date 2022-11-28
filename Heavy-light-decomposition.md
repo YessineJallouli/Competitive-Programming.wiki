@@ -89,7 +89,7 @@ int n;
 int segTree[4*N];
 
 int mrg(int x, int y) {
-    return max(x,y);
+    // segTree mrg
 }
 
 void build(int id = 0, int ns = 0, int ne = n-1) {
@@ -106,31 +106,11 @@ void build(int id = 0, int ns = 0, int ne = n-1) {
 }
 
 int get(int qs, int qe, int id = 0, int ns = 0, int ne = n-1) {
-    if (ns > qe || ne < qs) {
-        return 0; // 0 for sum/gcd/or/xor and 1 for and/product and infinity for max/min
-    }
-    if (qs <= ns && qe >= ne) {
-        return segTree[id];
-    }
-    int l = 2*id+1;
-    int r = 2*id+2;
-    int md = (ns+ne)/2;
-    return mrg(get(qs, qe, l, ns, md), get(qs, qe, r, md+1, ne));
+    // segTree get
 }
 
 void upd(int pos, int val, int id = 0, int ns = 0, int ne = n-1) {
-    if (pos > ne || pos < ns)
-        return;
-    if (ns == ne) {
-        segTree[id] = val;
-        return;
-    }
-    int l = 2*id+1;
-    int r = 2*id+2;
-    int md = (ns+ne)/2;
-    upd(pos, val, l, ns, md);
-    upd(pos, val ,r, md+1, ne);
-    segTree[id] = mrg(segTree[l], segTree[r]);
+    // segTree upd
 }
 
 
