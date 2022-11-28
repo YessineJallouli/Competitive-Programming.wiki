@@ -17,6 +17,7 @@
 [Strongly Connected Components (SCC) : Kosaraju's algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Strongly-Connected-Components-(SCC)) \
 [Krushkal's MST (Minimum Spanning Tree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Krushkal's-MST-(Minimum-Spanning-Tree)) \
 [Prim's MST (Minimum Spanning Tree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Prim's-MST-(Minimum-Spanning-Tree))\
+[Rerooting](https://github.com/YessineJallouli/Competetive-Programming/wiki/Rerooting) \
 [LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Lowest-Common-Ancestor)) \
 [Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find) \
 [Bipartite matching : Hungarian algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Bipartite-matching-:-Hungarian-algorithm)
