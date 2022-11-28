@@ -20,7 +20,8 @@
 [Rerooting](https://github.com/YessineJallouli/Competetive-Programming/wiki/Rerooting) \
 [LCA (Lowest Common Ancestor)](https://github.com/YessineJallouli/Competetive-Programming/wiki/LCA-(Lowest-Common-Ancestor)) \
 [Union Find](https://github.com/YessineJallouli/Competetive-Programming/wiki/Union-Find) \
-[Bipartite matching : Hungarian algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Bipartite-matching-:-Hungarian-algorithm)
+[Bipartite matching : Hungarian algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Bipartite-matching-:-Hungarian-algorithm) \
+[Bipartite matching : Kuhn's algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Bipartite-matching-:-Kuhn's-algorithm)
 ### Data Structures 
 [Ordered Statistic Tree (__gnu_pbds)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Ordered-Statistic-Tree-(__gnu_pbds)) \
 [Segment Tree](https://github.com/YessineJallouli/Competetive-Programming/wiki/Segment-Tree)\
