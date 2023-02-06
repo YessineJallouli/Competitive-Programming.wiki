@@ -46,4 +46,4 @@
 [Z-function](https://github.com/YessineJallouli/Competetive-Programming/wiki/Z-function) \
 [Suffix array](https://github.com/YessineJallouli/Competetive-Programming/wiki/Suffix-array)
 ### Techniques :
-[Xor Basis]()
+[Xor Basis](https://github.com/YessineJallouli/Competetive-Programming/wiki/Xor-Basis)
