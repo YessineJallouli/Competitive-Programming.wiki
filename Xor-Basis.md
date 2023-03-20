@@ -25,3 +25,7 @@ struct xorBasis {
     }
 };
 ```
+Resources : \
+https://codeforces.com/blog/entry/68953 \
+Problems : \
+https://codeforces.com/contest/959/problem/F
