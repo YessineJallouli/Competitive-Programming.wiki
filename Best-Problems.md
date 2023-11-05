@@ -24,6 +24,7 @@ Codeforces :
 0641E --> Fen Tree && Compression           (2000)      
 101473J > LCA && MST                        (2000)      
 1605D --> GameTheory && Tree && Bitwise     (2100)
+104505F > segTree
 Others :
 thabit.io/contests/1005/problem/D --> Dp
 </pre>
