@@ -9,6 +9,11 @@
 ### Number Theory : 
 [Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2)) \
 [Sieve of Eratosthenes](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sieve-of-Eratosthenes) 
+
+### Mathematics :
+
+[Matrices](https://github.com/YessineJallouli/Competitive-Programming/wiki/Matrices)
+
 ### Graph Theory : 
 [Shortest path : Dijkstra](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Dijkstra)\
 [Shortest path : Bellman Ford](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Bellman-Ford) \
