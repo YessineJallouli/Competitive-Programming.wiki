@@ -60,5 +60,6 @@ matrix fastP(matrix &a, ll pw) {
 }
 
 ```
-Problems : 
-https://codeforces.com/contest/821/problem/E
+Problems : \
+https://codeforces.com/contest/821/problem/E \
+https://cses.fi/problemset/task/1096
