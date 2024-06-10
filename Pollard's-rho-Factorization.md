@@ -86,3 +86,6 @@ vector<ull> get_divisors(ull n) {
     return divisors;
 }
 ```
+
+Problems : \
+https://codeforces.com/gym/104854/problem/C
