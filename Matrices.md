@@ -1,11 +1,12 @@
 ```Cpp
 // this is a structure for a square matrix 
 
+const int mod = 1e9+7;
+ 
 struct matrix {
-    int mod = 1e9+7;
-    vector<vector<int>> values;
+    vector<vector<ll>> values;
     explicit matrix(int n) {
-        values.resize(n, vector<int>(n, 0));
+        values.resize(n, vector<ll>(n, 0));
     }
     static matrix identity(int n) {
         matrix res(n);
@@ -17,25 +18,20 @@ struct matrix {
         int n = (int) values.size();
         matrix res(n);
         for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                ll sum = 0;
-                for (int k = 0; k < n; k++) {
-                    sum = (1LL*sum + (1LL*values[i][k]*A.values[k][j])%mod)%mod;
+            for (int k = 0; k < n; k++) {
+                for (int j = 0; j < n; j++) {
+                    res.values[i][j] = (res.values[i][j] + (values[i][k]*A.values[k][j])%mod);
                 }
-                res.values[i][j] = (int) sum;
+            }
+        }
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                res.values[i][j]%= mod;
             }
         }
         return res;
     }
-
-    matrix& operator=(const matrix& A) {
-        int n = (int) values.size();
-        for (int i = 0; i < n; i++)
-            for (int j = 0; j < n; j++)
-                values[i][j] = A.values[i][j];
-        return *this;
-    }
-
+ 
     void print() {
         int n = (int) values.size();
         for (int i = 0; i < n; i++) {
