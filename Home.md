@@ -10,6 +10,7 @@
 [Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2)) \
 [Sieve of Eratosthenes](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sieve-of-Eratosthenes) \
 [Euler totient function (phi)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Euler-totient-function-(phi)) \
+[Möbius Function](https://github.com/YessineJallouli/Competitive-Programming/wiki/M%C3%B6bius-Function) \
 [Pollard's rho Factorization](https://github.com/YessineJallouli/Competitive-Programming/wiki/Pollard's-rho-Factorization)
 
 ### Mathematics :
