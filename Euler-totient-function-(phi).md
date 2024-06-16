@@ -1,3 +1,4 @@
+Generate Euler function :
 ```Cpp
 
 #include <bits/stdc++.h>
