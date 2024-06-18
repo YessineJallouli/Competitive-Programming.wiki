@@ -1,4 +1,4 @@
-## Welcome to the Competetive-Programming wiki!
+## Welcome to the Competitive-Programming wiki!
 
 ### Tools for contest :
 [Stress Test](https://github.com/YessineJallouli/Competetive-Programming/wiki/Stress-Test) \
