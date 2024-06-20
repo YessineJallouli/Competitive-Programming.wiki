@@ -31,3 +31,8 @@ int main() {
             printf("%d %d\n", mt[i] + 1, i + 1);
 }
 ```
+Problems : \
+https://codeforces.com/group/YTYmnVxV00/contest/216244/problem/G \
+https://codeforces.com/gym/101485/attachments (Problem E) \
+Video : \
+https://www.youtube.com/watch?v=4VYVnEcLZpQ
