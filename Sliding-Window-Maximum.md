@@ -15,3 +15,6 @@ vector<int> maxSlidingWindow(vector<int>& a, int k) {
     return ans;
 }
 ```
+Problems: \
+https://codeforces.com/contest/372/problem/C \
+https://codeforces.com/gym/105190/problem/J
