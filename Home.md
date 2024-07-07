@@ -54,4 +54,5 @@
 [Z-function](https://github.com/YessineJallouli/Competetive-Programming/wiki/Z-function) \
 [Suffix array](https://github.com/YessineJallouli/Competetive-Programming/wiki/Suffix-array)
 ### Techniques :
-[Xor Basis](https://github.com/YessineJallouli/Competetive-Programming/wiki/Xor-Basis)
+[Xor Basis](https://github.com/YessineJallouli/Competetive-Programming/wiki/Xor-Basis) \
+[Sliding Window Maximum](https://github.com/YessineJallouli/Competitive-Programming/wiki/Sliding-Window-Maximum)
