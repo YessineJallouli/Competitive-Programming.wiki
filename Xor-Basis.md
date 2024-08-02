@@ -5,7 +5,7 @@ struct xorBasis {
         memset(basis, 0,sizeof basis);
     }
     void addVector(int x) {
-        for (int i = 0; i < 31; i++) {
+        for (int i = 30; i >= 0; i--) {
             if (((1 << i) & x)  == 0) continue;
             if (basis[i])
                 x^= basis[i];
@@ -22,6 +22,16 @@ struct xorBasis {
                 sz++;
         }
         return sz;
+    }
+    int getMax(){
+        int value=0;
+        for(int i=30;i>=0;i--){
+            if(value&(1<<i)) continue;
+            if(basis[i]){
+                value^=basis[i];
+            }
+        }
+        return value;
     }
 };
 ```
