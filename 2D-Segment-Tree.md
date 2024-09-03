@@ -64,9 +64,32 @@ void update(int x, int y, int val, int vx = 0, int lx = 0, int rx = n-1) {
     update_y(vx, lx, rx, 0, 0, m-1, x, y, val);
 }
 
+void build_y(int vx, int lx, int rx, int vy, int ly, int ry) {
+    if (ly == ry) {
+        if (lx == rx)
+            tree[vx][vy] = a[lx][ly];
+        else
+            tree[vx][vy] = mrg(tree[vx*2+1][vy], tree[vx*2+2][vy]);
+    } else {
+        int my = (ly + ry) / 2;
+        build_y(vx, lx, rx, vy*2+1, ly, my);
+        build_y(vx, lx, rx, vy*2+2, my+1, ry);
+        tree[vx][vy] = mrg(tree[vx][vy*2+1] , tree[vx][vy*2+2]);
+    }
+}
+ 
+void build_x(int vx = 0, int lx = 0, int rx = n-1) {
+    if (lx != rx) {
+        int mx = (lx + rx) / 2;
+        build_x(vx*2+1, lx, mx);
+        build_x(vx*2+2, mx+1, rx);
+    }
+    build_y(vx, lx, rx, 0, 0, m-1);
+}
+
 int main() {
     SaveTime
-    // build by update
+    // build by build_x
     // zero indexed
 }
 ```
