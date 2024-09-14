@@ -9,7 +9,7 @@ For a given positive integer `n`, `λ(n)` is defined as the smallest positive in
 
 for all integers `a` that are coprime to `n`. In other words, `λ(n)` is the least common multiple of the orders of all integers modulo `n` that are coprime to `n`.
 
-### Definition
+### Implementation
 
 ```cpp
 #include <bits/stdc++.h>
