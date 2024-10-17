@@ -13,7 +13,8 @@
 [Möbius Function](https://github.com/YessineJallouli/Competitive-Programming/wiki/M%C3%B6bius-Function) \
 [Pollard's rho Factorization](https://github.com/YessineJallouli/Competitive-Programming/wiki/Pollard's-rho-Factorization) \
 [Carmichael Totient](https://github.com/YessineJallouli/Competitive-Programming/wiki/Carmichael-Totient) \
-[General Sieve (RAMI)](https://github.com/YessineJallouli/Competitive-Programming/wiki/General-Sieve-(RAMI)) 
+[General Sieve (RAMI)](https://github.com/YessineJallouli/Competitive-Programming/wiki/General-Sieve-(RAMI)) \
+[Chinese Remainder Theorem](https://github.com/YessineJallouli/Competitive-Programming/wiki/Chinese-Remainder-Theorem)
 
 ### Mathematics :
 
