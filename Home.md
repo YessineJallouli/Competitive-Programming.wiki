@@ -59,3 +59,6 @@
 ### Techniques :
 [Xor Basis](https://github.com/YessineJallouli/Competetive-Programming/wiki/Xor-Basis) \
 [Sliding Window Maximum](https://github.com/YessineJallouli/Competitive-Programming/wiki/Sliding-Window-Maximum)
+
+### Geometry :
+[Geometry Template (By Arpa)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Geometry-Template-(By-Arpa))
