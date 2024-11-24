@@ -1,62 +1,93 @@
+Problem : Given l and r , output xor of k smallest elements (it works with sum also)
 ```Cpp
 #include <bits/stdc++.h>
 #define ll long long
-#define SaveTime ios_base::sync_with_stdio(false), cin.tie(0);
 using namespace std;
 
-const int N = 1e5+7;
-int neutral = 0;   //neutral element
+const int N = 1e5 + 5;
 
+struct node;
+extern node* empty_node;
 struct node {
-    int sum;
-    node *l;
-    node *r;
+    int freq; // frequency of a value
+    int xr; // xor of values
+    node *l, *r;
     node() {
-        sum = neutral;
-        l = NULL;
-        r = NULL;
+        freq = 0;
+        xr = 0;
+        l = this;
+        r = this;
     }
-    node(int _sum, node* _l, node* _r) {
-        sum = _sum;
-        l = _l;
-        r = _r;
+    node(int f, int x, node *l = empty_node, node *r = empty_node) {
+        freq = f;
+        xr = x;
+        this->l = l;
+        this->r = r;
     }
 };
 
-inline int segment_sum(node * root)
-{
-    return root?root->sum:neutral;
+node* empty_node = new node;
+
+node* mrg(node* l, node* r) {
+    // you can change xor to sum
+    return new node(l->freq + r->freq, (l->xr) ^ (r->xr), l, r);
 }
 
-node* mrg(node *n1, node *n2) {
-    return new node(segment_sum(n1) + segment_sum(n2), n1, n2);
-}
-
-node* insert(node* root, int pos, int val, int ns = -1e9, int ne = 1e9) {
-    if (pos < ns || pos > ne) {
+node* insert(node *root, int val, int ns = 0, int ne = 1<<30) {
+    if (val > ne || val < ns) {
         return root;
     }
     if (ns == ne) {
-        return new node(segment_sum(root) + val, nullptr, nullptr);
+        int v1 = root->freq + 1;
+        int x = 0;
+        if (v1 % 2) {
+            x = val;
+        }
+        return new node(v1, x);
     }
-    if (root == NULL) {
-        root = new node();
+    int md = ns + (ne - ns) / 2;
+    node *l = insert(root->l, val, ns, md);
+    node *r = insert(root->r, val, md + 1, ne);
+    return mrg(l,r);
+}
+
+node* roots[N];
+
+int query(node *rtst, node *rten, int k, int ns = 0, int ne = 1<<30) {
+    if (ns == ne) {
+        // return k*ns if it's sum
+        if (k % 2) {
+            return ns;
+        } else {
+            return 0;
+        }
     }
-    int md = (ns+ne)/2;
-    node* n1 = insert(root->l, pos, val, ns, md);
-    node* n2 = insert(root->r, pos, val, md+1, ne);
-    return mrg(n1,n2);
+    int lsz = rten->l->freq - rtst->l->freq;
+    int md = ns + (ne - ns) / 2;
+    if (k <= lsz) {
+        return query(rtst->l, rten->l, k, ns, md);
+    } else {
+        int xorr = (rten->l->xr) ^ (rtst->l->xr);
+        return xorr ^ query(rtst->r, rten->r, k - lsz, md + 1, ne);
+    }
 }
 
 int main() {
-    SaveTime
-    int n; cin >> n;
-    node* roots[n+1];
-    roots[0] = NULL;
+    ios_base::sync_with_stdio(false); cin.tie(nullptr);
+    int n,m; cin >> n >> m;
+    roots[0] = empty_node;
+    int a[n + 1];
     for (int i = 1; i <= n; i++) {
-        int x; cin >> x;
-        roots[i] = insert(roots[i-1], x,1);
+        cin >> a[i];
+        roots[i] = insert(roots[i - 1], a[i]);
     }
+    while (m--) {
+        int l, r, k;
+        cin >> l >> r >> k;
+        k = min(k, r - l + 1);
+        cout << query(roots[l - 1], roots[r], k) << '\n';
+    }
+    return 0;
 }
 ```
 Problems :\
