@@ -91,4 +91,5 @@ int main() {
 }
 ```
 Problems :\
-https://www.spoj.com/problems/KQUERY/en/
+https://www.spoj.com/problems/KQUERY/en/ \
+https://codeforces.com/group/YTYmnVxV00/contest/568776/problem/F
