@@ -7,7 +7,6 @@
 [Testing Tool For GCJ](https://github.com/YessineJallouli/Competetive-Programming/wiki/Testing-Tool-For-GCJ)
 
 ### Number Theory : 
-[Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2)) \
 [Sieve of Eratosthenes](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sieve-of-Eratosthenes) \
 [Euler totient function (phi)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Euler-totient-function-(phi)) \
 [Möbius Function](https://github.com/YessineJallouli/Competitive-Programming/wiki/M%C3%B6bius-Function) \
@@ -15,6 +14,11 @@
 [Carmichael Totient](https://github.com/YessineJallouli/Competitive-Programming/wiki/Carmichael-Totient) \
 [General Sieve (RAMI)](https://github.com/YessineJallouli/Competitive-Programming/wiki/General-Sieve-(RAMI)) \
 [Chinese Remainder Theorem](https://github.com/YessineJallouli/Competitive-Programming/wiki/Chinese-Remainder-Theorem)
+
+### Combinatorics :
+[Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2)) \
+[Lucas's theorem](https://github.com/YessineJallouli/Competitive-Programming/wiki/Lucas's-theorem)
+
 
 ### Mathematics :
 
