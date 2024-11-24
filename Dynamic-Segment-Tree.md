@@ -72,6 +72,3 @@ int main() {
         dynTree = insert(dynTree, i,x);
     }
 }
-```
-Problem : \
-https://codeforces.com/group/YTYmnVxV00/contest/568776/problem/F
