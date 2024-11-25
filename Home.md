@@ -55,6 +55,7 @@
 [Mo's on tree (Query on Path)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-Path)) \
 [Mo's & Update](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-&-Update) \
 [Heavy Light Decomposition](https://github.com/YessineJallouli/Competetive-Programming/wiki/Heavy-light-decomposition) \
+[HLD : Non Commutative Merge](https://github.com/YessineJallouli/Competitive-Programming/wiki/HLD-:-Non-Commutative-Merge) \
 [Centroid Decomposition](https://github.com/YessineJallouli/Competetive-Programming/wiki/Centroid-Decomposition)
 ### Strings :
 [Prefix function. KMP algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Prefix-function.-KMP-algorithm) \
