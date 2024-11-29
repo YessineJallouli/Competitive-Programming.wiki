@@ -64,7 +64,8 @@
 ### Techniques :
 [Xor Basis](https://github.com/YessineJallouli/Competetive-Programming/wiki/Xor-Basis) \
 [Sliding Window Maximum](https://github.com/YessineJallouli/Competitive-Programming/wiki/Sliding-Window-Maximum) \
-[2-SAT](https://github.com/YessineJallouli/Competitive-Programming/wiki/2%E2%80%90SAT-(By-Rami)) 
+[2-SAT](https://github.com/YessineJallouli/Competitive-Programming/wiki/2%E2%80%90SAT-(By-Rami)) \
+[Convex Hull Trick (CHT)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Convex-Hull-Trick-(CHT))
 
 ### Geometry :
 [Geometry Template (By Arpa)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Geometry-Template-(By-Arpa))
