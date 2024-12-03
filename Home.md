@@ -13,7 +13,8 @@
 [Pollard's rho Factorization](https://github.com/YessineJallouli/Competitive-Programming/wiki/Pollard's-rho-Factorization) \
 [Carmichael Totient](https://github.com/YessineJallouli/Competitive-Programming/wiki/Carmichael-Totient) \
 [General Sieve (RAMI)](https://github.com/YessineJallouli/Competitive-Programming/wiki/General-Sieve-(RAMI)) \
-[Chinese Remainder Theorem](https://github.com/YessineJallouli/Competitive-Programming/wiki/Chinese-Remainder-Theorem)
+[Chinese Remainder Theorem](https://github.com/YessineJallouli/Competitive-Programming/wiki/Chinese-Remainder-Theorem) \
+[Extended Euclidean Algorithm](https://github.com/YessineJallouli/Competitive-Programming/wiki/Extended-Euclidean-Algorithm)
 
 ### Combinatorics :
 [Binomial coefficient O(N) && O(N^2)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Binomial-coefficient--O(N)-&&-O(N%5E2)) \
