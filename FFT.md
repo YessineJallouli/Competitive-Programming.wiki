@@ -43,8 +43,8 @@ vector<cx> multiply(vector<cx> a, vector<cx> b) {
 
     a.resize(n);
     b.resize(n);
-    inplace_fft2(a, false);
-    inplace_fft2(b, false);
+    inplace_fft2(a, false); 
+    inplace_fft2(b, false); // true for cross correlation
     for (int i = 0; i < n; i++)
         a[i]*= b[i];
     inplace_fft2(a, true);
