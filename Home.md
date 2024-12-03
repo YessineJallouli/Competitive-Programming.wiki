@@ -24,7 +24,8 @@
 ### Mathematics :
 
 [Matrices](https://github.com/YessineJallouli/Competitive-Programming/wiki/Matrices) \
-[FFT](https://github.com/YessineJallouli/Competitive-Programming/wiki/FFT)
+[FFT](https://github.com/YessineJallouli/Competitive-Programming/wiki/FFT) \
+[NTT](https://github.com/YessineJallouli/Competitive-Programming/wiki/NTT)
 
 ### Graph Theory : 
 [Shortest path : Dijkstra](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Dijkstra)\
