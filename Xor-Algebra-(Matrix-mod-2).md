@@ -60,7 +60,6 @@ struct VecXor
         if (!content.empty()) z^= ((content.back() >> Bits) & (O.content.back() >> Bits)).count()&1;
         return z;
     }
-    //bool operator==(const VecXor &O) const = default;
 };
 
 XOR_TEMPLATE
@@ -267,9 +266,9 @@ struct MatXor : vector<VecXor<Bits>>
     // Determinant of a square matrix
     bool det() const
     {
-        auto [T,_1,dir,_2,_3] = row_echelon(MatXor(rows(),0));
+        auto dec = row_echelon(MatXor(rows(),0));
         bool w=true;
-        for (int i=0;w && i<rows();i++) w= w && T[i][i];
+        for (int i=0;w && i<rows();i++) w= w && dec.E[i][i];
         return w;
     }
 
@@ -290,27 +289,37 @@ struct MatXor : vector<VecXor<Bits>>
 };
 
 int main() {
-    int n,m,k; cin >> n >> m >> k;
+    int n,m; cin >> n >> m;
     MatXor A(n,m);
-    MatXor B(m,k);
     for (int i = 0; i < n; i++) {
         for (int j = 0; j < m; j++) {
-            char c; cin >> c;
+            char c;
+            cin >> c;
             A[i][j] = (c == '1');
         }
     }
-    for (int i = 0; i < m; i++) {
-        for (int j = 0; j < k; j++) {
-            char c; cin >> c;
-            B[i][j] = (c == '1');
-        }
-    }
-    MatXor C = A*B;
+    MatXor B(n,1);
     for (int i = 0; i < n; i++) {
-        for (int j = 0; j < k; j++) {
-            cout << C[i][j];
+        char c; cin >> c;
+        B[i][0] = (c == '1');
+    }
+    MatXor X = A.solve(B);
+    if (X.empty()) {
+        cout << -1 << '\n';
+    }
+    else {
+        auto kernel = A.null_basis();
+        cout << kernel.size() << '\n';
+        for (int i = 0; i < m; i++) {
+            cout << X[i][0];
         }
         cout << '\n';
+        for (auto e : kernel) {
+            for (int i = 0; i < m; i++) {
+                cout << e[i];
+            }
+            cout << '\n';
+        }
     }
 }
 ```
