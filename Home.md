@@ -27,7 +27,8 @@
 [FFT](https://github.com/YessineJallouli/Competitive-Programming/wiki/FFT) \
 [FFT with modulo](https://github.com/YessineJallouli/Competitive-Programming/wiki/FFT-with-modulo) \
 [NTT](https://github.com/YessineJallouli/Competitive-Programming/wiki/NTT) \
-[Xor Algebra (Matrix mod 2)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Xor-Algebra-(Matrix-mod-2))
+[Xor Algebra (Matrix mod 2)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Xor-Algebra-(Matrix-mod-2)) \
+[Linear Algebra](https://github.com/YessineJallouli/Competitive-Programming/wiki/Linear-Algebra)
 
 ### Graph Theory : 
 [Shortest path : Dijkstra](https://github.com/YessineJallouli/Competetive-Programming/wiki/Shortest-path-:-Dijkstra)\
