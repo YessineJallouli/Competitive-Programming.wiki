@@ -69,7 +69,11 @@
 [Xor Basis](https://github.com/YessineJallouli/Competetive-Programming/wiki/Xor-Basis) \
 [Sliding Window Maximum](https://github.com/YessineJallouli/Competitive-Programming/wiki/Sliding-Window-Maximum) \
 [2-SAT](https://github.com/YessineJallouli/Competitive-Programming/wiki/2%E2%80%90SAT-(By-Rami)) \
-[Convex Hull Trick (CHT)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Convex-Hull-Trick-(CHT))
+[Convex Hull Trick (CHT)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Convex-Hull-Trick-(CHT)) \
+[And Convolution](https://github.com/YessineJallouli/Competitive-Programming/wiki/And-Convolution) \
+[Xor Convolution](https://github.com/YessineJallouli/Competitive-Programming/wiki/Xor-Convolution) \
+[Gcd Convolution](https://github.com/YessineJallouli/Competitive-Programming/wiki/Gcd-Convolution) \
+[Lcm Convolution](https://github.com/YessineJallouli/Competitive-Programming/wiki/Lcm-Convolution)
 
 ### Geometry :
 [Geometry Template (By Arpa)](https://github.com/YessineJallouli/Competitive-Programming/wiki/Geometry-Template-(By-Arpa))
