@@ -55,7 +55,8 @@
 [Fenwick Tree (BIT)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Fenwick-Tree-(BIT)) \
 [Sparse Table (RMQ)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Sparse-Table-(RMQ)) \
 [Trie](https://github.com/YessineJallouli/Competetive-Programming/wiki/Trie) \
-[0-1 Trie](https://github.com/YessineJallouli/Competetive-Programming/wiki/0-1-Trie) 
+[0-1 Trie](https://github.com/YessineJallouli/Competetive-Programming/wiki/0-1-Trie) \
+[Li-Chao](https://github.com/YessineJallouli/Competitive-Programming/wiki/Li%E2%80%90Chao)
 ### Algorithms :
 [Mo's Algorithm](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-algorithm) \
 [Mo's on tree (Query on Subtree)](https://github.com/YessineJallouli/Competetive-Programming/wiki/Mo's-on-tree-(Query-on-subtree)) \
