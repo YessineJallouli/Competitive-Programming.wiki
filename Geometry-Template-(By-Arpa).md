@@ -163,17 +163,19 @@ vector<pt> CircleCircleIntersection(pt a, pt b, double r, double R) {
 // polygon, assuming that the coordinates are listed in a clockwise or
 // counterclockwise fashion.  Note that the centroid is often known as
 // the "center of gravity" or "center of mass".
-double ComputeSignedArea(const vector<pt> &p) {
-	double area = 0;
+
+// use ll for this 
+ll ComputeSignedArea(const vector<pt> &p) {
+	ll area = 0;
 	for(int i = 0; i < p.size(); i++) {
 		int j = (i+1) % p.size();
 		area += p[i].x*p[j].y - p[j].x*p[i].y;
 	}
-	return area / 2.0;
+	return area;
 }
 
-double ComputeArea(const vector<pt> &p) {
-	return fabs(ComputeSignedArea(p));
+ll ComputeArea(const vector<pt> &p) {
+	return abs(ComputeSignedArea(p));
 }
 
 pt ComputeCentroid(const vector<pt> &p) {
