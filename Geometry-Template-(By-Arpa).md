@@ -240,6 +240,132 @@ pair<double, double> CircleSegmentIntersection(pt a, pt b, pt c, double r) {
 	return {max<double>(0, min(coefOnLine(a, ret[0], b), coefOnLine(a, ret[1], b))),
 			min<double>(1, max(coefOnLine(a, ret[0], b), coefOnLine(a, ret[1], b)))};
 }
+
+bool cmpx(const pt& a, const pt& b) {
+    if (a.x == b.x) return a.y < b.y;
+    return a.x < b.x;
+}
+
+bool cmpy(const pt& a, const pt& b) {
+    if (a.y == b.y) return a.x < b.x;
+    return a.y < b.y;
+}
+
+// change everything to long long
+ll closest_pair_rec(int l, int r, vector<pt>& a, vector<pt>& tmp) {
+    if (r - l <= 3) {
+        ll d = INF;
+        for (int i = l; i < r; ++i)
+            for (int j = i + 1; j < r; ++j)
+                d = min(d, dist2(a[i], a[j]));
+        sort(a.begin() + l, a.begin() + r, cmpy); // sort by y in this segment
+        return d;
+    }
+    int m = (l + r) >> 1;
+    ll midx = a[m].x;
+    ll d = min(
+        closest_pair_rec(l, m, a, tmp),
+        closest_pair_rec(m, r, a, tmp)
+    );
+    // merge by y-coordinate
+    merge(a.begin() + l, a.begin() + m,
+          a.begin() + m, a.begin() + r,
+          tmp.begin(), cmpy);
+    copy(tmp.begin(), tmp.begin() + (r - l), a.begin() + l);
+    // build vertical strip |x - midx|^2 < d
+    vector<pt> strip;
+    strip.reserve(r - l);
+    for (int i = l; i < r; ++i) {
+        ll dx = a[i].x - midx;
+        if (dx*dx < d) strip.push_back(a[i]);
+    }
+    // only check next points with small y-diff
+    for (int i = 0; i < (int)strip.size(); ++i) {
+        for (int j = i + 1; j < (int)strip.size(); ++j) {
+            ll dy = strip[j].y - strip[i].y;
+            if (dy*dy >= d) break;
+            d = min(d, dist2(strip[i], strip[j]));
+        }
+    }
+    return d;
+}
+
+ll closest_pair(vector<pt>& a) {
+    int n = (int)a.size();
+    if (n < 2) return 0; // or INF, depending on problem statement
+    sort(a.begin(), a.end(), cmpx);   // sort by x
+    vector<pt> tmp(n);
+    return closest_pair_rec(0, n, a, tmp);
+}
+
+double orient(const pt &a, const pt &b, const pt &c) {
+    // >0 : left turn (CCW), <0 : right turn (CW), 0 : collinear
+    return cross(b - a, c - a);
+}
+ 
+// Monotone chain convex hull
+// - returns hull in CCW order, without repeating the first point
+// - if include_collinear = true, keeps collinear boundary points
+vector<pt> ConvexHull(vector<pt> pts, bool include_collinear = false) {
+    int n = (int)pts.size();
+    if (n <= 1) return pts;
+ 
+    // sort by x, then y
+    sort(pts.begin(), pts.end(), [](const pt &a, const pt &b) {
+        if (fabs(a.x - b.x) > EPS) return a.x < b.x;
+        return a.y < b.y;
+    });
+ 
+    // remove duplicates
+    pts.erase(unique(pts.begin(), pts.end(), [](const pt &a, const pt &b) {
+        return fabs(a.x - b.x) < EPS && fabs(a.y - b.y) < EPS;
+    }), pts.end());
+ 
+    if ((int)pts.size() <= 1) return pts;
+ 
+    vector<pt> lower, upper;
+    // build lower hull
+    for (const pt &p : pts) {
+        while ((int)lower.size() >= 2) {
+            pt a = lower[(int)lower.size() - 2];
+            pt b = lower[(int)lower.size() - 1];
+            double cr = orient(a, b, p);
+            if (include_collinear) {
+                if (cr < -EPS) lower.pop_back();
+                else break;
+            } else {
+                if (cr <= EPS) lower.pop_back();
+                else break;
+            }
+        }
+        lower.push_back(p);
+    }
+    for (int i = (int)pts.size() - 1; i >= 0; --i) {
+        const pt &p = pts[i];
+        while ((int)upper.size() >= 2) {
+            pt a = upper[(int)upper.size() - 2];
+            pt b = upper[(int)upper.size() - 1];
+            double cr = orient(a, b, p);
+            if (include_collinear) {
+                if (cr < -EPS) upper.pop_back();
+                else break;
+            } else {
+                if (cr <= EPS) upper.pop_back();
+                else break;
+            }
+        }
+        upper.push_back(p);
+    }
+    lower.pop_back();
+    upper.pop_back();
+    vector<pt> hull = lower;
+    hull.insert(hull.end(), upper.begin(), upper.end());
+ 
+    return hull;
+}
+
+
+
 ```
 Problems : \
 https://codeforces.com/problemset/problem/1284/E \
