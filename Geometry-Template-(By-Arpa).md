@@ -1,6 +1,6 @@
 ```cpp
 double INF = 1e100;
-double EPS = 1e-12;
+double EPS = 1e-6;
 
 struct pt { 
 	double x, y; 
@@ -25,6 +25,26 @@ pt RotateCCW90(pt p)   { return pt(-p.y,p.x); }
 pt RotateCW90(pt p)    { return pt(p.y,-p.x); }
 pt RotateCCW(pt p, double t) { 
 	return pt(p.x*cos(t)-p.y*sin(t), p.x*sin(t)+p.y*cos(t)); 
+}
+
+// sort around origin
+// use this : sort(pts.begin(), pts.end(), AngleCmp);
+bool AngleCmp(const pt &a, const pt &b) {
+    double A = atan2(a.y, a.x);
+    double B = atan2(b.y, b.x);
+    if (fabs(A - B) > EPS) return A < B;       // smaller angle first
+    return dist2(a, pt(0,0)) < dist2(b, pt(0,0)); // tie-breaker
+}
+
+// usage
+// PIVOT = pts[0];        // or any pivot
+// sort(pts.begin(), pts.end(), AngleCmpPivot);
+pt PIVOT;
+bool AngleCmpPivot(const pt &a, const pt &b) {
+    double A = atan2(a.y - PIVOT.y, a.x - PIVOT.x);
+    double B = atan2(b.y - PIVOT.y, b.x - PIVOT.x);
+    if (fabs(A - B) > EPS) return A < B;
+    return dist2(a, PIVOT) < dist2(b, PIVOT); // closer to pivot first
 }
 
 // project point c onto line through a and b
@@ -259,7 +279,7 @@ ll closest_pair_rec(int l, int r, vector<pt>& a, vector<pt>& tmp) {
         ll d = INF;
         for (int i = l; i < r; ++i)
             for (int j = i + 1; j < r; ++j)
-                d = min(d, dist2(a[i], a[j]));
+                d = min<ll>(d, dist2(a[i], a[j]));
         sort(a.begin() + l, a.begin() + r, cmpy); // sort by y in this segment
         return d;
     }
@@ -286,7 +306,7 @@ ll closest_pair_rec(int l, int r, vector<pt>& a, vector<pt>& tmp) {
         for (int j = i + 1; j < (int)strip.size(); ++j) {
             ll dy = strip[j].y - strip[i].y;
             if (dy*dy >= d) break;
-            d = min(d, dist2(strip[i], strip[j]));
+            d = min<ll>(d, dist2(strip[i], strip[j]));
         }
     }
     return d;
@@ -366,8 +386,56 @@ vector<pt> ConvexHull(vector<pt> pts, bool include_collinear = false) {
     return hull;
 }
 
+struct Circle {
+    pt c;
+    double r;
+    Circle() : c(0, 0), r(0) {}
+    Circle(const pt &c, double r) : c(c), r(r) {}
+};
 
+bool InsideCircle(const Circle &C, const pt &p) {
+    return dist2(C.c, p) <= (C.r + EPS) * (C.r + EPS);
+}
 
+Circle CircleFromTwoPoints(const pt &a, const pt &b) {
+    pt c = (a + b) / 2.0;
+    double r = sqrt(dist2(a, b)) / 2.0;
+    return Circle(c, r);
+}
+
+Circle CircleFromThreePoints(const pt &a, const pt &b, const pt &c) {
+    pt center = ComputeCircleCenter(a, b, c);
+    double r = sqrt(dist2(center, a));
+    return Circle(center, r);
+}
+
+// O(n)
+Circle MinimumEnclosingCircle(vector<pt> pts) {
+    int n = (int)pts.size();
+    if (n == 0) return Circle(pt(0, 0), 0.0);
+    if (n == 1) return Circle(pts[0], 0.0);
+
+    static mt19937_64 mt(chrono::steady_clock::now().time_since_epoch().count());
+    shuffle(pts.begin(), pts.end(), mt);
+
+    Circle C(pts[0], 0.0);
+    for (int i = 1; i < n; ++i) {
+        if (InsideCircle(C, pts[i])) continue;
+
+        C = Circle(pts[i], 0.0);
+        for (int j = 0; j < i; ++j) {
+            if (InsideCircle(C, pts[j])) continue;
+
+            C = CircleFromTwoPoints(pts[i], pts[j]);
+            for (int k = 0; k < j; ++k) {
+                if (InsideCircle(C, pts[k])) continue;
+
+                C = CircleFromThreePoints(pts[i], pts[j], pts[k]);
+            }
+        }
+    }
+    return C;
+}
 ```
 Problems : \
 https://codeforces.com/problemset/problem/1284/E \
