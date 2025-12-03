@@ -75,6 +75,15 @@ double DistancePointPlane(double x, double y, double z,
 	return fabs(a*x+b*y+c*z-d)/sqrt(a*a+b*b+c*c);
 }
 
+// reflect p on the line (l1,l2)
+pt reflect(pt p, pt l1, pt l2) {
+    pt z = p - l1, w = l2 - l1;
+    double w2 = dot(w, w);
+    double a = (z.x * w.x + z.y * w.y) / w2;
+    double b = (z.y * w.x - z.x * w.y) / w2;
+    return l1 + pt(a*w.x + b*w.y, a*w.y - b*w.x);
+}
+
 // determine if lines from a to b and c to d are parallel or collinear
 bool LinesParallel(pt a, pt b, pt c, pt d) { 
 	return fabs(cross(b-a, c-d)) < EPS; 
