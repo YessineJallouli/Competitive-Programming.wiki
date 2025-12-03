@@ -85,6 +85,19 @@ pt reflect(pt p, pt l1, pt l2) {
     return l1 + pt(a*w.x + b*w.y, a*w.y - b*w.x);
 }
 
+// returns a point D on the bisector of angle BAC
+pt Bisector(pt a, pt b, pt c) {
+    pt u = b - a;
+    pt v = c - a;
+    double lu = sqrt(dot(u, u));
+    double lv = sqrt(dot(v, v));
+    if (lu < EPS || lv < EPS) return a;  // degenerate
+    u = u / lu;   // make them unit vectors
+    v = v / lv;
+    // direction of angle bisector = u + v
+    return a + u + v;   // this point D lies on the bisector
+}
+
 // determine if lines from a to b and c to d are parallel or collinear
 bool LinesParallel(pt a, pt b, pt c, pt d) { 
 	return fabs(cross(b-a, c-d)) < EPS; 
