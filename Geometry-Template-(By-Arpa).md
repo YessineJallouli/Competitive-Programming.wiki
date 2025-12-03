@@ -1,4 +1,5 @@
 ```cpp
+// warning : Always use fabs (not abs) to compare
 double INF = 1e100;
 double EPS = 1e-6;
 
